@@ -13,7 +13,7 @@ OSはUbuntuがおすすめです。以下の手順でもUbuntuを前提に説明
 ## MongoDB Atlas の準備
 [こちら](https://www.mongodb.com/atlas) のページの「Try Free」というリンクからアクセスして、ユーザ登録およびDBの作成を行ってください（このページでは詳しい契約の方法等は解説しません）
 
-設定にあたり、作成したDBについての接続情報が必要です。これらの情報はデータベース管理画面のトップから、「Connect」→「Connect your application」で出てくる文字列について、以下の部分を抜き出してメモしておいてください。
+設定にあたり、作成したDBについてのホスト名が必要です。この情報はデータベース管理画面のトップから、「Connect」→「Connect your application」で出てくる文字列について、以下の部分を抜き出してメモしておいてください。
 
 `mongodb+srv://(ユーザ名):<password>@[[この部分]]/myFirstDatabase?retryWrites=true&w=majority`
 
