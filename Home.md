@@ -1,6 +1,6 @@
 # Udonite Container
 
-非P2P型ユドナリウム `Udonite <https://github.com/Mafty-Hs/Udonite>`_ の実行環境をOCIコンテナで実行する環境を構築するための
+非P2P型ユドナリウム [Udonite](https://github.com/Mafty-Hs/Udonite) の実行環境をOCIコンテナで実行する環境を構築するための
 コンテナ定義およびブートストラップスクリプト群です。
 
 設置のために必要な各種設定やビルド等の作業を極力簡略化し、設置難易度を下げる目的で作成しています。
