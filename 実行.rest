@@ -7,6 +7,8 @@
 sudo ./docker/build-client.sh
 ```
 
+実行中、赤文字で ``npm notice`` または ``npm WARN`` から始まるログが表示される場合がありますが、これは問題ありません。
+
 ビルドされたクライアントは、 ``public_html/udonite/`` 以下に配置されます
 
 サーバの実行
@@ -15,7 +17,7 @@ sudo ./docker/build-client.sh
 以下のコマンドでサーバを実行します。パスワードを要求される場合があります。
 
 ```
-sudo docker-compose up -d
+sudo docker-compose up -d --build
 ```
 
 サーバの実行が完了したら、 ``https://(サーバのドメイン名)/udonite/`` にアクセス可能になっているはずです。ここにアクセスしてユドナイトの部屋一覧画面が表示されていれば無事導入は成功しています。
