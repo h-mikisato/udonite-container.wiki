@@ -59,7 +59,13 @@ git clone https://github.com/h-mikisato/udonite-container.git
 cd udonite-container
 ```
 
-コマンドで展開したディレクトリに入ります。以降の作業手順は全てこのディレクトリで行います 
+コマンドで展開したディレクトリに入ります。以降の作業手順は全てこのディレクトリで行います。
+
+以下のコマンドで、 Udonite のソースコードを別途取得します。
+
+```
+git submodule update --init
+```
 
 ------
 
