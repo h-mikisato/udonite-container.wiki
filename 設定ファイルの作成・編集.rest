@@ -1,41 +1,41 @@
 ホスト名の設定
 =============
 
-以下のコマンドで `host.env` ファイルを作成します
+以下のコマンドで ``host.env`` ファイルを作成します
 
 ```
 cp host.env.template host.env
 ```
 
-その後、 vi もしくは nano コマンドで、 `host.env` を編集します。 host.envは以下のような内容になっています
+その後、 vi もしくは nano コマンドで、 ``host.env`` を編集します。 host.envは以下のような内容になっています
 
 ```
 NGINX_HOST=localhost.example
 ```
 
-この `localhost.example` という部分を、サーバのドメイン名に変更します。このドメインでUdoniteアクセスします。
+この ``localhost.example`` という部分を、サーバのドメイン名に変更します。このドメインでUdoniteアクセスします。
 
 .env ファイルの作成
 ==================
 
-以下のコマンドで、 `.env` ファイルを作成します。このファイルは隠しファイルなので、 `-a` オプションをつけたlsコマンドでないと表示されません
+以下のコマンドで、 ``.env`` ファイルを作成します。このファイルは隠しファイルなので、 ``-a`` オプションをつけたlsコマンドでないと表示されません
 
 ```
 ./env-bootstrap.sh
 ```
 
-`.env` の内容は、dockerの実行ユーザをホスト環境と揃えるために使用されます。
+``.env`` の内容は、dockerの実行ユーザをホスト環境と揃えるために使用されます。
 
 クライアントの設定ファイルの作成・編集
 ===================================
 
-以下のコマンドで、 `udonite-client/config.yaml` を作成します。
+以下のコマンドで、 ``udonite-client/config.yaml`` を作成します。
 
 ```
 cp udonite-client/config.yaml.template udonite-client/config.yaml
 ```
 
-これは実行時に Udonite の設定ファイル `src/assets/config.yaml` に置き換わるものです。
+これは実行時に Udonite の設定ファイル ``src/assets/config.yaml`` に置き換わるものです。
 
 作成後、
 
@@ -49,21 +49,21 @@ vi udonite-client/config.yaml
 nano udonite-client/config.yaml
 ```
 
-コマンドで `udonite-client/config.yaml` を編集します。編集内容は基本的に Udonite のものと同じですが、
-Udonite-Server のURLを指定する行（ `!!! DO NOT EDIT !!!` とコメントしてあります）は編集しないでください（実行時に動的に置き換えます）。
+コマンドで ``udonite-client/config.yaml`` を編集します。編集内容は基本的に Udonite のものと同じですが、
+Udonite-Server のURLを指定する行（ ``!!! DO NOT EDIT !!!`` とコメントしてあります）は編集しないでください（実行時に動的に置き換えます）。
 
 そのため、設定する部分はBCDice-APIのURLの部分のみです。お好きな `公開サーバ <https://api-status.bcdice.org/>`_ のURLを入力してください。
 
 サーバの設定ファイルの作成・編集
 =============================
 
-以下のコマンドで、 `udonite-server/default.yaml` を作成します
+以下のコマンドで、 ``udonite-server/default.yaml`` を作成します
 
 ```
 cp udonite-server/default.yaml.template udonite-server/default.yaml
 ```
 
-これは実行時に Udonite-Server の設定ファイル `config/default.yaml` に置き換わるものです。
+これは実行時に Udonite-Server の設定ファイル ``config/default.yaml`` に置き換わるものです。
 
 作成後、
 
@@ -77,10 +77,10 @@ vi udonite-server/default.yaml
 nano udonite-server/default.yaml
 ```
 
-コマンドで `udonite-server/default.yaml` を編集します。編集内容は基本的に Udonite-Server のものと同じですが、
-サーバのホストURLおよび、storageのパスに関係する行（ `!!! DO NOT EDIT !!!` とコメントしてあります）は編集しないでください（実行時に動的に置き換えます）。
+コマンドで ``udonite-server/default.yaml`` を編集します。編集内容は基本的に Udonite-Server のものと同じですが、
+サーバのホストURLおよび、storageのパスに関係する行（ ``!!! DO NOT EDIT !!!`` とコメントしてあります）は編集しないでください（実行時に動的に置き換えます）。
 
-以前の手順でメモしていたMongoDB Atlasへの接続情報はここに入力します。 `ip` の項にメモしておいたURLを入力し、 `user` と `password` に事前に設定したユーザ名とパスワードを入力してください。 `port` はそのままでOKです
+以前の手順でメモしていたMongoDB Atlasへの接続情報はここに入力します。 ``ip`` の項にメモしておいたURLを入力し、 ``user`` と ``password`` に事前に設定したユーザ名とパスワードを入力してください。 ``port`` はそのままでOKです
 
 SSL証明書の取得
 ==============
@@ -122,7 +122,7 @@ EFF news, campaigns, and ways to support digital freedom.
 (Y)es/(N)o:
 ```
 
-問題なければSSL証明書は、 `letsencrypt/etc_letsencrypt` 以下に配置されます。
+問題なければSSL証明書は、 ``letsencrypt/etc_letsencrypt`` 以下に配置されます。
 
 ここで失敗した場合、Web用のポートが開いていない可能性が高いです。パケットフィルタリング設定等を確認してください。
 
