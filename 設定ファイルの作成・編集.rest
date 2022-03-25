@@ -40,13 +40,13 @@ cp udonite-client/config.yaml.template udonite-client/config.yaml
 作成後、
 
 ```
-vi udonite-client/config.yaml
+nano udonite-client/config.yaml
 ```
 
 もしくは
 
 ```
-nano udonite-client/config.yaml
+vi udonite-client/config.yaml
 ```
 
 コマンドで ``udonite-client/config.yaml`` を編集します。編集内容は基本的に Udonite のものと同じですが、
@@ -68,13 +68,13 @@ cp udonite-server/default.yaml.template udonite-server/default.yaml
 作成後、
 
 ```
-vi udonite-server/default.yaml
+nano udonite-server/default.yaml
 ```
 
 もしくは
 
 ```
-nano udonite-server/default.yaml
+vi udonite-server/default.yaml
 ```
 
 コマンドで ``udonite-server/default.yaml`` を編集します。編集内容は基本的に Udonite-Server のものと同じですが、
