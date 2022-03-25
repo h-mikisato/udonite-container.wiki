@@ -13,7 +13,7 @@ cp host.env.template host.env
 NGINX_HOST=localhost.example
 ```
 
-この ``localhost.example`` という部分を、サーバのドメイン名に変更します。このドメインでUdoniteアクセスします。
+この ``localhost.example`` という部分を、サーバのドメイン名に変更します。このドメインでUdoniteにアクセスします。
 
 .env ファイルの作成
 ==================
