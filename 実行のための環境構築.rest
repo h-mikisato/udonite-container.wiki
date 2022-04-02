@@ -15,7 +15,7 @@ sudo apt update; sudo apt install -y git
 Red Hat系のOSでは以下のようなコマンドになるかと思います（※Ubuntuを選択した人は以下のコマンドを打つ必要はありません）
 
 ```
-sudo dnf -y update; sudo dnf -y install git
+sudo dnf -y install git
 ```
 
 dockerのインストール
