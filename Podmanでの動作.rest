@@ -2,7 +2,7 @@ udonite-containerはDockerだけでなく `Podman <https://podman.io>`_ にも�
 
 DockerとPodmanにはいろいろと違いはありますが、RedHat系のLinuxを使う方には特別なインストールが不要であるためPodmanをお勧めできます。
 
-ただし、あまり知識のない方にはUbuntu(Debian系OS)およびDockerの使用をお勧めしており、本ドキュメントも基本的にはこの環境を前提として記述しています。
+ただし、あまり知識のない方にはUbuntu(Debian系OS)およびDockerの使用をお勧めしており、本ドキュメントの他のページも基本的にはこの環境を前提として記述しています。
 
 - この環境から外れてでも自分はRedHat系OSの扱いの方が慣れている
 - 自分はDockerがあまり好きではない/Dockerをわざわざ外部から導入するのが手間なので標準のアプリ内で構築したい
