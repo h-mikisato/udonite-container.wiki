@@ -31,3 +31,7 @@ Udonite Container
 - `実行 <https://github.com/h-mikisato/udonite-container/wiki/%E5%AE%9F%E8%A1%8C>`_
 - `運用設定 <https://github.com/h-mikisato/udonite-container/wiki/%E9%81%8B%E7%94%A8%E8%A8%AD%E5%AE%9A>`_
 - `更新手順 <https://github.com/h-mikisato/udonite-container/wiki/%E6%9B%B4%E6%96%B0%E6%89%8B%E9%A0%86>`_
+
+上級者向け
+
+- `Podmanでの動作 <https://github.com/h-mikisato/udonite-container/wiki/Podman%E5%AF%BE%E5%BF%9C>`_
