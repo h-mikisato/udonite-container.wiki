@@ -6,7 +6,7 @@
 以下のコマンドで、上記の設定実行ジョブをOSに登録します。パスワードの入力を求められる場合があります。
 
 ```
-sudo ./cron-setting.sh
+sudo ./docker/cron-setting.sh
 ```
 
 このコマンドを実行すると、 ``/etc/cron.d/udonite-maintain`` というファイルが作成され、cronによる定期実行ジョブが登録されます。
