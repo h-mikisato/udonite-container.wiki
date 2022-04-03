@@ -34,4 +34,4 @@ Udonite Container
 
 上級者向け
 
-- `Podmanでの動作 <https://github.com/h-mikisato/udonite-container/wiki/Podman%E5%AF%BE%E5%BF%9C>`_
+- `Podmanでの動作 <https://github.com/h-mikisato/udonite-container/wiki/Podman%E3%81%A7%E3%81%AE%E5%8B%95%E4%BD%9C>`_
